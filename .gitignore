@@ -1,0 +1,39 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# Build products
+*.dll
+*.exe
+*.pdb
+*.obj
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unreal autosaves
+Saved/
+
+# Build files
+Build/Receipts/
+
+# Crash reports
+crashinfo-*
+
+# Visual Studio Code
+.vscode/
